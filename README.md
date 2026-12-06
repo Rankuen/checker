@@ -8,32 +8,32 @@ serial. the report can be exported to a text file for support.
 no driver, nothing is sent anywhere. everything comes from the registry, smbios, wmi, setupapi
 and a few storage ioctls.
 
-c++23 host on webview2, ui in react + tailwind, bundled into one html file that is embedded in
-the exe.
+![checker](docs/screenshot.png)
+
+usage
+----
+
+grab checker.exe from [releases](https://github.com/Rankuen/checker/releases), run it and accept
+the uac prompt. the scan runs on its own when the window opens. the download icon at the top
+saves everything to a .txt, the eye on the serials page blurs the values before a screenshot.
+
+needs the webview2 runtime, which windows 11 already has.
 
 build
 ----
 
-visual studio 2022 (desktop c++), node 20+, webview2 runtime (already on windows 11).
+visual studio 2022 (desktop c++), node 20+.
 
 open checker.sln, release | x64, build. nuget pulls the webview2 sdk and the ui is built before
 the resources. output is bin/Release/checker.exe. release asks for admin, debug doesn't.
 
-working on the ui alone, with sample data:
+c++23 host on webview2, ui in react + tailwind bundled into one html file embedded in the exe.
+to work on the ui alone, with sample data:
 
     npm --prefix web run dev
 
 notes
 ----
 
-- if a standard user elevates with another account's credentials, per-user data (programs
-  installed for that user, store packages, the export folder) belongs to that account.
 - tpm ek hash is sha-256 of the der subjectpublickeyinfo.
 - the install date is reset by every feature update.
-
-references
-----
-
-- https://www.dmtf.org/standards/smbios (dsp0134)
-- https://learn.microsoft.com/windows/win32/fileio/working-with-nvme-devices
-- https://learn.microsoft.com/microsoft-edge/webview2/
