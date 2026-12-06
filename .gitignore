@@ -1,0 +1,17 @@
+bin/
+obj/
+packages/
+x64/
+.vs/
+.vscode/
+.idea/
+*.user
+*.obj
+*.exe
+*.pdb
+*.ilk
+node_modules/
+web/dist/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
