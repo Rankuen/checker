@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="res">
+      <UniqueIdentifier>{21142123-2A70-5D2A-8800-B7A90C31DB6F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{FDAA38BC-A1A3-555A-B9DE-5D9BA66D2136}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{B71ECBBD-D4CB-5253-BFD2-8D5C9C66269B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\scan">
+      <UniqueIdentifier>{CF29F689-03C1-5008-B193-E591890F6D1F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\scan\overview">
+      <UniqueIdentifier>{8C79D095-8242-578D-AB4E-3168D9E67EE2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\scan\serials">
+      <UniqueIdentifier>{E44562E1-AC66-57A7-A7AF-B5CEA4B75622}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\scan\smbios">
+      <UniqueIdentifier>{DFE301FC-EFB9-5175-BAE0-EFD51C02435D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\util">
+      <UniqueIdentifier>{6F106F31-D575-5A23-83DF-948C388C4E9B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\c_app_window.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\c_report.cpp">
+      <Filter>src\scan</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\c_software_inventory.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\detection_info.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\graphics_info.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\hardware_info.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\os_info.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\security_info.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\size_format.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\overview\storage_info.cpp">
+      <Filter>src\scan\overview</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\scanner.cpp">
+      <Filter>src\scan</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\serials\device_serials.cpp">
+      <Filter>src\scan\serials</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\serials\platform_serials.cpp">
+      <Filter>src\scan\serials</Filter>
+    </ClCompile>
+    <ClCompile Include="src\scan\smbios\c_smbios_table.cpp">
+      <Filter>src\scan\smbios</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\c_json_writer.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\c_registry_key.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\c_wmi_session.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\device_query.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\storage_device.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\text.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\util\windows_info.cpp">
+      <Filter>src\util</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app\c_app_error.hpp">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\c_app_window.hpp">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\resource.hpp">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\c_report.hpp">
+      <Filter>src\scan</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\c_software_inventory.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\detection_info.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\graphics_info.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\hardware_info.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\os_info.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\security_info.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\size_format.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\overview\storage_info.hpp">
+      <Filter>src\scan\overview</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\scanner.hpp">
+      <Filter>src\scan</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\serials\serial_sections.hpp">
+      <Filter>src\scan\serials</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\smbios\c_smbios_table.hpp">
+      <Filter>src\scan\smbios</Filter>
+    </ClInclude>
+    <ClInclude Include="src\scan\smbios\smbios_layout.hpp">
+      <Filter>src\scan\smbios</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\c_com_scope.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\c_json_writer.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\c_registry_key.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\c_unique_resource.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\c_wmi_session.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\device_query.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\storage_device.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\text.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+    <ClInclude Include="src\util\windows_info.hpp">
+      <Filter>src\util</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res\app.rc">
+      <Filter>res</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\app.ico">
+      <Filter>res</Filter>
+    </Image>
+    <Manifest Include="res\app.manifest">
+      <Filter>res</Filter>
+    </Manifest>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>

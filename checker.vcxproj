@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{C5B30BE4-7580-405C-91D6-F37978674A6A}</ProjectGuid>
+    <RootNamespace>checker</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup>
+    <OutDir>$(SolutionDir)bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)obj\$(Configuration)\</IntDir>
+    <TargetName>checker</TargetName>
+    <WebView2LoaderPreference>Static</WebView2LoaderPreference>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>true</EnableUAC>
+      <AdditionalDependencies>bcrypt.lib;crypt32.lib;dwmapi.lib;dxgi.lib;iphlpapi.lib;ncrypt.lib;ntdll.lib;propsys.lib;setupapi.lib;shlwapi.lib;tbs.lib;wbemuuid.lib;wscapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <AdditionalManifestFiles>$(ProjectDir)res\app.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\c_app_window.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\scan\c_report.cpp" />
+    <ClCompile Include="src\scan\overview\c_software_inventory.cpp" />
+    <ClCompile Include="src\scan\overview\detection_info.cpp" />
+    <ClCompile Include="src\scan\overview\graphics_info.cpp" />
+    <ClCompile Include="src\scan\overview\hardware_info.cpp" />
+    <ClCompile Include="src\scan\overview\os_info.cpp" />
+    <ClCompile Include="src\scan\overview\security_info.cpp" />
+    <ClCompile Include="src\scan\overview\size_format.cpp" />
+    <ClCompile Include="src\scan\overview\storage_info.cpp" />
+    <ClCompile Include="src\scan\scanner.cpp" />
+    <ClCompile Include="src\scan\serials\device_serials.cpp" />
+    <ClCompile Include="src\scan\serials\platform_serials.cpp" />
+    <ClCompile Include="src\scan\smbios\c_smbios_table.cpp" />
+    <ClCompile Include="src\util\c_json_writer.cpp" />
+    <ClCompile Include="src\util\c_registry_key.cpp" />
+    <ClCompile Include="src\util\c_wmi_session.cpp" />
+    <ClCompile Include="src\util\device_query.cpp" />
+    <ClCompile Include="src\util\storage_device.cpp" />
+    <ClCompile Include="src\util\text.cpp" />
+    <ClCompile Include="src\util\windows_info.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app\c_app_error.hpp" />
+    <ClInclude Include="src\app\c_app_window.hpp" />
+    <ClInclude Include="src\app\resource.hpp" />
+    <ClInclude Include="src\scan\c_report.hpp" />
+    <ClInclude Include="src\scan\overview\c_software_inventory.hpp" />
+    <ClInclude Include="src\scan\overview\detection_info.hpp" />
+    <ClInclude Include="src\scan\overview\graphics_info.hpp" />
+    <ClInclude Include="src\scan\overview\hardware_info.hpp" />
+    <ClInclude Include="src\scan\overview\os_info.hpp" />
+    <ClInclude Include="src\scan\overview\security_info.hpp" />
+    <ClInclude Include="src\scan\overview\size_format.hpp" />
+    <ClInclude Include="src\scan\overview\storage_info.hpp" />
+    <ClInclude Include="src\scan\scanner.hpp" />
+    <ClInclude Include="src\scan\serials\serial_sections.hpp" />
+    <ClInclude Include="src\scan\smbios\c_smbios_table.hpp" />
+    <ClInclude Include="src\scan\smbios\smbios_layout.hpp" />
+    <ClInclude Include="src\util\c_com_scope.hpp" />
+    <ClInclude Include="src\util\c_json_writer.hpp" />
+    <ClInclude Include="src\util\c_registry_key.hpp" />
+    <ClInclude Include="src\util\c_unique_resource.hpp" />
+    <ClInclude Include="src\util\c_wmi_session.hpp" />
+    <ClInclude Include="src\util\device_query.hpp" />
+    <ClInclude Include="src\util\storage_device.hpp" />
+    <ClInclude Include="src\util\text.hpp" />
+    <ClInclude Include="src\util\windows_info.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res\app.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\app.ico" />
+    <Manifest Include="res\app.manifest" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebUiSource Include="web\src\**\*;web\index.html;web\package.json;web\vite.config.ts" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="packages\Microsoft.Web.WebView2.1.0.2903.40\build\native\Microsoft.Web.WebView2.targets" Condition="Exists('packages\Microsoft.Web.WebView2.1.0.2903.40\build\native\Microsoft.Web.WebView2.targets')" />
+  </ImportGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('packages\Microsoft.Web.WebView2.1.0.2903.40\build\native\Microsoft.Web.WebView2.targets')" Text="WebView2 SDK is missing. Restore NuGet packages (right click the solution, Restore NuGet Packages) and build again." />
+  </Target>
+  <Target Name="BuildWebUi" BeforeTargets="ResourceCompile" Inputs="@(WebUiSource)" Outputs="$(ProjectDir)web\dist\index.html">
+    <Exec Command="npm ci" WorkingDirectory="$(ProjectDir)web" Condition="!Exists('$(ProjectDir)web\node_modules')" />
+    <Exec Command="npm run build" WorkingDirectory="$(ProjectDir)web" />
+  </Target>
+</Project>
